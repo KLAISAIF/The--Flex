@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Flex Living - Reviews Dashboard
 
 A comprehensive review management system for Flex Living properties with Hostaway integration.
@@ -167,3 +168,6 @@ The application has been manually tested for:
 ## Support
 
 For questions or issues, refer to the comprehensive `DOCUMENTATION.md` file.
+=======
+# The--Flex
+>>>>>>> 8c2f4fb1aa359aaf8122f1e32c3e01b9e4d31d31
